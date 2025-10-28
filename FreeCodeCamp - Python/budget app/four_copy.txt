@@ -1,0 +1,158 @@
+import math
+
+
+class Category:
+    balanceSumForAllCategory = {}
+
+    def __init__(self, name):
+        self.name = name
+        self.balanceSumForAllCategory.update({self.name:0})
+        self.ledger = []
+        self.balance = 0
+
+    def deposit(self, amount, description=""):
+        self.ledger.append({"amount": amount, "description": description})
+        self.balance += amount
+
+    def withdraw(self, amount, description=""):
+        self.ledger.append({"amount": amount * -1, "description": description})
+        if self.balance - amount >= 0:
+            self.balance -= amount
+            self.balanceSumForAllCategory[self.name] += amount
+            return True
+        else:
+            return False
+
+    def get_balance(self):
+        return self.balance
+
+    def transfer(self, amount, another_budget):
+        if self.balance >= amount:
+            another_budget.ledger.append({"amount": amount, "description": "Transfer from " + self.name})
+            another_budget.balance += amount
+            self.balanceSumForAllCategory[self.name] += amount
+            self.balance -= amount
+            self.ledger.append({"amount": amount * -1, "description": "Transfer to " + another_budget.name})
+
+            return True
+        else:
+            return False
+
+    def check_funds(self, amount):
+        if amount > self.balance:
+            return False
+        else:
+            return True
+
+    def __str__(self):
+        fullDescribe = self.name
+        while len(fullDescribe) != 30:
+            fullDescribe = "*" + fullDescribe + "*"
+
+        fullDescribe += "\n"
+
+        for i in range(len(self.ledger)):
+            self.ledger[i]["amount"] = str(round(self.ledger[i]["amount"], 2))
+            if not str(self.ledger[i]["amount"]).__contains__("."):
+                self.ledger[i]["amount"] = self.ledger[i]["amount"] + ".00"
+
+        for i in self.ledger:
+            description = i["description"]
+            amount = i["amount"]
+
+            if len(description) > 23:
+                description = description[0:23]
+
+            while len(description) < 23:
+                description += " "
+
+            while len(amount) < 7:
+                amount = " " + amount
+
+            fullDescribe += description + amount + "\n"
+
+        fullDescribe += "Total: " + str(self.balance)
+        return fullDescribe
+
+    pass
+
+
+def create_spend_chart(categories):
+    spendBar = "Percentage spent by category\n"
+    balance = categories.balanceSumForAllCategory
+
+    nameOfCategories = list(balance.keys())
+    nameOfCategories.sort(key=len, reverse=True)
+
+    lineLength = 5 + (len(nameOfCategories) * 3)
+
+    balanceSum = 0
+    for i in balance:
+        balanceSum += balance[i]
+
+    percentages = []
+    for i in balance:
+        percentages.append(int(math.floor((balance[i] / balanceSum * 10))))
+
+    for i in range(100, -10, -10):
+        spendBara = ""
+        if i == 0:
+            spendBara += "  " + str(i) + "| "
+            for j in percentages:
+                if j*10 >= i:
+                    spendBara += "o  "
+        elif i < 100:
+            spendBara += " " + str(i) + "| "
+            for j in percentages:
+                if j*10 >= i:
+                    spendBara += "o  "
+        else:
+            spendBara += str(i) + "| "
+            for j in percentages:
+                if j*10 >= i:
+                    spendBara += "o  "
+
+        while len(spendBara) <= lineLength:
+            if len(spendBara) == lineLength:
+                break
+            spendBara = spendBara + " "
+        spendBar += spendBara + "\n"
+    spendBar += "    " + ("-" * (len(nameOfCategories)*3 +1)) + "\n"
+    categoriesLength = []
+    for i in nameOfCategories:
+        categoriesLength.append(len(i))
+
+    for i in range(categoriesLength[0]):
+        line = "     "
+        for j in nameOfCategories:
+            try:
+                line += j[i] + "  "
+            except:
+                continue
+
+        while len(line) != lineLength:
+            line += " "
+        line += "\n"
+        spendBar += line
+
+    return spendBar
+
+
+
+
+
+
+food = Category("Food")
+entertainment = Category("Entertainment")
+business = Category("Business")
+food.deposit(900, "deposit")
+entertainment.deposit(900, "deposit")
+business.deposit(900, "deposit")
+
+food.withdraw(105.55)
+entertainment.withdraw(33.40)
+business.withdraw(10.99)
+
+print(food)
+
+print(create_spend_chart(Category))

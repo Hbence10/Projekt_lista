@@ -1,0 +1,59 @@
+<div id="mainDiv" class="container-fluid my-4">
+  <div class="row d-flex flex-lg-row">
+
+      <!-- Helyi ido elorejelzes, kereses opcio, es mai ido (lg-ben): -->
+      <div class="col-lg-2 d-lg-flex justify-content-start align-items-center order-lg-0 d-md-none d-sm-none d-none">
+          <button (click)="checkLocalWeather('homeContainer')" class="mx-2"><i class="fa-solid fa-house"></i></button>
+          <button (click)="checkLocalWeather('localWeather')" class="mx-2"><i class="fa-solid fa-location-dot"></i></button>
+          <button (click)="showInput = !showInput"  class=""><i class="fa-solid fa-magnifying-glass"></i></button>
+          <input [(ngModel)]="searchedTown" [@inputAnimation]="showInput ? 'show' : 'hide'" class="mx-1" id="searchInput" placeholder="Search a Town"  type="text" (keydown.Enter)="search()">
+      </div>
+
+      <!-- Fo cim: -->
+      <div class="col-lg-8 order-lg-1 order-md-0 order-sm-0 order-0">
+          <h1 class="text-center">Weather-App</h1>
+      </div>
+
+      <!-- Mertekegyseg valtas (lg-ben): -->
+      <div class="col-lg-2 d-lg-flex flex-lg-row justify-content-end order-lg-2 d-md-none d-sm-none d-none">
+          <div class="mx-1 d-flex">
+              <button onclick="colorSwitch('light')" class="mx-1"><i class="fa-solid fa-sun"></i></button>
+              <button onclick="colorSwitch('night')" class="mx-1"><i class="fa-solid fa-moon"></i></button>
+          </div>
+
+          <select class="form-select" id="unitSelect" #newUnit (change)="main.switchUnit(newUnit.value)">
+              <option value="" selected disabled hidden></option>
+              <option value="metric" [selected]="main.selectedUnit == 'metric'">°C</option>
+              <option value="imperial" [selected]="main.selectedUnit == 'imperial'">°F</option>
+              <option value="standard" [selected]="main.selectedUnit == 'standard'">°K</option>
+          </select>
+      </div>
+
+      <!-- md-tol: -->
+      <div class="col-lg-4 mt-4 p-0 d-lg-none d-md-block">
+          <div class="container-fluid">
+              <div class="row d-flex flex-row justify-content-between">
+                  <div class="col-6 p-0 d-flex justify-content-start align-items-center">
+                      <button (click)="checkLocalWeather('homeContainer')" class="mx-2"><i class="fa-solid fa-house"></i></button>
+                      <button (click)="checkLocalWeather('localWeather')" class="mx-2"><i class="fa-solid fa-location-dot"></i></button>
+                      <button (click)="showInput = !showInput"  class=""><i class="fa-solid fa-magnifying-glass"></i></button>
+                      <input [(ngModel)]="searchedTown" [@inputAnimation]="showInput ? 'show' : 'hide'" class="mx-1" id="searchInput" placeholder="Search a Town"  type="text" (keydown.Enter)="search()">
+                  </div>
+                  <div class="col-6 p-0 d-flex flex-lg-row justify-content-end">
+                      <div class="mx-1 d-flex">
+                          <button onclick="colorSwitch('light')" class="mx-1"><i class="fa-solid fa-sun"></i></button>
+                          <button onclick="colorSwitch('night')" class="mx-1"><i class="fa-solid fa-moon"></i></button>
+                      </div>
+                      <select class="form-select" id="unitSelect" #newUnitSmall (change)="main.switchUnit(newUnitSmall.value)">
+                          <option value="" selected disabled hidden></option>
+                          <option value="metric" [selected]="main.selectedUnit == 'metric'">°C</option>
+                          <option value="imperial" [selected]="main.selectedUnit == 'imperial'">°F</option>
+                          <option value="standard" [selected]="main.selectedUnit == 'standard'">°K</option>
+                      </select>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+  </div>
+</div>

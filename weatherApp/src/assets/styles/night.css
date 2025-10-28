@@ -1,0 +1,47 @@
+/* 
+Indok arra hogy miert kell mindegyikhez !important: 
+lenyegeben ez a css elobb tolt be, mint az adott componenteke es a componentek cssei felulirnak ezt
+*/
+
+* {
+    color: rgb(255, 195, 84) !important;
+    transition: 1s;
+}
+
+body { 
+    background-image: url(../img/nightBg.png) !important;
+}
+
+.eachDetail{ 
+    box-shadow: 0px 0px 18px 1px rgba(255, 195, 84, 0.81) !important;
+}
+
+#unitSelect{
+    color: rgb(255, 195, 84) !important;
+    border: 1px solid rgb(255, 195, 84) !important;
+}
+
+option {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    color: rgb(255, 195, 84) !important;
+}
+
+#searchInput{
+    border: 1px solid rgb(255, 195, 84) !important;
+}
+
+#searchInput::placeholder{
+    color: rgb(255, 195, 84) !important;
+}
+
+.foreCastButton{
+    border: 1px solid rgb(255, 195, 84) !important;
+}
+
+#header{
+    box-shadow: 0px 0px 10px 5px rgb(255, 195, 84);
+}
+
+.cityColumn{
+    box-shadow: 0px 0px 18px 1px rgb(255, 195, 84)   !important;
+}

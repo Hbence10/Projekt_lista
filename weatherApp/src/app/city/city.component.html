@@ -1,0 +1,82 @@
+<div class="container-fluid">
+  <div class="row d-lg-flex justify-content-lg-center" [@loadingAnimation]>
+
+    @for (city of main.cities; track city; let i = $index) {
+      <div class="col-lg-2  mx-2 my-md-5 my-sm-5 my-5 p-0">
+        <div class="container-fluid cityColumn" (mouseover)="showList[i] = false" (mouseleave)="showList[i] = true">
+          <!-- Adott varosrol egy kep: -->
+          <div class="row" [@imgAnimation]="showList[i]">
+            <div class="col-lg-12 p-0">
+              <img src="../../assets/img/city/{{city.img}}" [alt]="city.name" class="img-fluid" >
+            </div>
+          </div>
+          <!-- Adott varos neve, es hogy a varos melyik orszagban van -->
+          <div class="row mt-2 mb-0" [@titleAnimation]="showList[i]" style="position: relative; top: 0px !important;">
+            <div class="col-lg-12">
+              <h1 class="m-0">{{city.name}}</h1>
+              <p class="m-0">{{city.country}}</p>
+            </div>
+          </div>
+          <!-- Az adott varosnak a jelenlegi idojarasa: -->
+          <div  class="row" [@showDetails]="!showList[i]">
+            <div class="col-lg-12 p-0">
+              <div class="container-fluid d-flex flex-column">
+                <!-- Egy altalanos homerseklet -->
+                <div class="row" style="height: 40px !important;">
+                  <div class="col-lg-12">
+                    <h1 class="text-center">{{city.currentWeather.normalTemperature}} {{main.selectedUnitSign}}</h1>
+                  </div>
+                </div>
+                <!-- Fo mondat -->
+                <div class="row mb-4 mt-2" style="height: 60px;">
+                  <div class="col-lg-12">
+                    <h4 class="text-center">{{city.currentWeather.mainTitle | titlecase}}</h4>
+                  </div>
+                </div>
+                <!-- Adatok: -->
+                <div class="row mb-3" style="height: 220px;">
+                  <div class="col-lg-12">
+                    <div class="d-flex">
+                      <p class="w-75 flex-fill m-0 text-start">Max Temperature:</p>
+                      <p class="w-25 flex-fill m-0 text-end">{{city.currentWeather.maxTemperature}}{{main.selectedUnitSign}}</p>
+                    </div>
+                    <div class="d-flex">
+                      <p class="w-75 flex-fill m-0 text-start">Min Temperature:</p>
+                      <p class="w-75 flex-fill m-0 text-end">{{city.currentWeather.minTemperature}}{{main.selectedUnitSign}}</p>
+                    </div>
+                    <div class="d-flex">
+                      <p class="w-75 flex-fill m-0 text-start">Humidity:</p>
+                      <p class="w-75 flex-fill m-0 text-end">{{city.currentWeather.humidity}}%</p>
+                    </div>
+                    <div class="d-flex">
+                      <p class="w-75 flex-fill m-0 text-start">Nebulosity:</p>
+                      <p class="w-75 flex-fill m-0 text-end">{{city.currentWeather.cloud}} </p>
+                    </div>
+                    <div class="d-flex">
+                      <p class="w-75 flex-fill m-0 text-start">Wind speed:</p>
+                      <p class="w-75 flex-fill m-0 text-end">{{city.currentWeather.windSpeed}}</p>
+                    </div>
+                    <div class="d-flex">
+                      <p class="w-75 flex-fill m-0 text-start">Wind gust:</p>
+                      <p class="w-75 flex-fill m-0 text-end">{{city.currentWeather.windGust}} </p>
+                    </div>
+                    <div class="d-flex">
+                      <p class="w-75 flex-fill m-0 text-start">Rain:</p>
+                      <p class="w-75 flex-fill m-0 text-end">mm</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Elorejelzeshez navigalo gomb: -->
+                <div class="row mb-1 flex-fill" style="height: 180px">
+                  <div class="col-lg-12 d-flex justify-content-end align-items-end">
+                    <button (click)="checkForeCast(city.name)" class="showButton foreCastButton">Check Forecast</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>

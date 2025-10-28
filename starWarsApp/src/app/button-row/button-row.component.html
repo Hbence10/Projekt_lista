@@ -1,0 +1,9 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-lg-12 d-flex justify-content-center align-items-center flex-wrap">
+      @for (number of main.buttonNumbers; track number) {
+        <button class="btn btn-outline-dark mx-2" (click)="changePage(number)" [class.selectedButton]="number == main.activePage">{{number}}</button>
+      }
+    </div>
+  </div>
+</div>

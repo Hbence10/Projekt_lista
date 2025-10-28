@@ -1,0 +1,32 @@
+import re
+
+def arithmetic_arranger(problems, show_answers=False):
+    fullProblem = ""
+
+    if(len(problems) > 5):
+        return "Error: Too many problems."
+
+    for i in range(len(problems)):
+        fullProblem += problems[i]
+
+    if(fullProblem.__contains__("*") or fullProblem.__contains__("/")):
+        return "Error: Operator must be '+' or '-'."
+
+    firstRow = []
+    secondRow = []
+
+    for i in range(len(problems)):
+        if(problems[i].__contains__("+")):
+            firstRow.append(problems[i][0: problems[i].index("+") - 1])
+            secondRow.append(problems[i][problems[i].index("+") +2 :])
+        else:
+            firstRow.append(problems[i][0: problems[i].index("-") - 1])
+            secondRow.append(problems[i][problems[i].index("-") + 2:])
+
+    for i in range(len(firstRow)):
+        if len(firstRow[i]) > 4 or len(secondRow[i]) > 4:
+            return "Error: Numbers cannot be more than four digits."
+
+    if re.findall("[a-zA-Z]", fullProblem):
+        return "Error: Numbers must only contain digits."
+

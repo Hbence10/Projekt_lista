@@ -1,0 +1,68 @@
+<div class="container-fluid">
+  <!-- Az adott varosnak a neve: -->
+  <div class="row mt-5">
+    <div class="col-lg-12">
+      <h1 class="text-center">Avarage weather in {{main.cityName}}</h1>
+    </div>
+  </div>
+
+  <div class="row d-flex justify-content-center" >
+    <!-- Az adott oszlop: -->
+    @for (details of main.foreCast; track details; let i = $index) {
+      <div class="col-lg-3 my-3 eachDetail" (mouseover)="showColumns[i] = true" (mouseleave)="showColumns[i] = false" >
+        <!-- Datum reszleg (md-tol) -->
+        <h1 class="d-lg-none text-md-start mb-lg-0">{{main.selectedDates[i][0]}}.<span class="d-lg-none ">{{main.selectedDates[i][0]}}</span></h1>
+        <!-- Napnak a neve (md-tol) -->
+        <h4 class="d-lg-none d-md-block text-center">{{main.selectedDaysNames[i]}}</h4>
+        <!-- Datum reszleg (lg-ben): -->
+        <div class="date d-lg-flex flex-column d-md-none d-sm-none d-none">
+          <h1 class="text-lg-center mb-lg-0">{{main.selectedDates[i][0]}}</h1>
+          <h1 class="text-center mb-lg-0 ">{{main.selectedDates[i][1]}}</h1>
+        </div>
+        <!-- Informacios Div: -->
+        <div class="detailsDiv d-lg-flex flex-fill justify-content-center flex-row">
+          <!-- Fo homersekletek (nappali/esti): -->
+          <div class="gradeDiv flex-fill d-flex flex-lg-column flex-md-row flex-sm-row flex-row justify-content-center align-items-start">
+            <div class="d-flex flex-row" style="height: 75px;"><!-- nappali homerseklet: -->
+              <i class="fa-regular fa-sun sunIcon mx-1"></i>
+              <h4 class="dGrade">{{details.avgDailyWeather}} {{main.selectedUnitSign}}</h4>
+            </div>
+            <div class="d-flex flex-row" style="height: 75px;"> <!-- esti homerseklet: -->
+              <i style="margin-left: 15px !important;" class="fa-regular fa-moon moonIcon mx-1"></i>
+              <h4 class="nGrade">{{details.avgNightWeather}} {{main.selectedUnitSign}}</h4>
+            </div>
+          </div>
+          <!-- Tovabbi adatok: -->
+          @if (showColumns[i]) {
+            <div class="moreDetails">
+              <div class="container-fluid">
+                <!-- Az adott nap jellemzese: -->
+                <div class="row">
+                  <div class="col-lg-12">
+                    <h2 class="text-center">{{details.description | titlecase}}</h2>
+                  </div>
+                </div>
+                <!-- Maradek adat: -->
+                <div class="row">
+                  <div class="col-lg-12">
+                    <ul>
+                      <li>Max temperature: {{details.largestTemperature}} {{main.selectedUnitSign}}</li>
+                      <li>Min temperature: {{details.smallestTemperature}} {{main.selectedUnitSign}}</li>
+                      <li>Wind Speed: {{details.windSpeed}}</li>
+                      <li>Humidity: {{details.humidity}}</li>
+                      <li>Nebulosity: {{details.cloud}}</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          }
+        </div>
+        <!-- Az adott napnak a neve (lg-ben): -->
+        <div class="dayTextDiv d-lg-flex justify-content-center align-items-end d-md-none d-sm-none d-none">
+          <h4 class="dayText">{{main.selectedDaysNames[i]}}</h4>
+        </div>
+      </div>
+    }
+  </div>
+</div>

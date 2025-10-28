@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@400;500&family=Teko&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@400;500&family=Teko:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@400;500&family=Source+Code+Pro&family=Teko:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@200&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@200&family=Josefin+Sans:wght@200&display=swap');
+
+p, table, li{
+    font-family: 'Barlow Condensed', sans-serif;
+}
+
+.gomb {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: bold;
+}
+
+body {
+    background-attachment: fixed;
+}
+
+.main-title {
+    font-family: 'DM Serif Display', serif;
+    text-shadow: 5px 5px 3px darkcyan;
+}
+
+.alcim {
+    font-family: 'Edu TAS Beginner', cursive;
+}
+
+.second-title {
+    font-family: 'Edu TAS Beginner', cursive;
+    font-family: 'Teko', sans-serif;
+    font-size: xx-large;
+    font-size: 50px;
+}
+
+.car_title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-family: 'DM Serif Display', serif;
+}
+
+#audi2 {
+    background-color: rgba(0, 51, 51, 0.9);
+    /* color: white; */
+}
+
+.piros {
+    background-color: #990007;
+}
+
+.dodge_kepek{
+    width: 100%;
+    border-radius: 35px;
+}
+
+.kepek{
+    width: 180px;
+}
+
+.szoveg{
+    /*#243861*/
+    color: #f5f5dc;
+    
+}
+
+.kek{
+    background-color: #330099;
+}
+
+i{
+    color: white;
+}
+
+video{
+    margin: 0px 20px;
+}
+
+.proba {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url(img/main-background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.audi-kép {
+    background-image: url(img/backgrounds/Audi-R8-kép.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.dodge-kép {
+    background-image: url(img/backgrounds/Dodge-kep.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.nissan-kép {
+    background-image: url(img/backgrounds/Nissan-GT-R34.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+ul{
+    list-style: none;
+}
+
+.kerekites{
+    border-radius: 30px;
+}
+
+.dodge-szoveg {
+    text-align: right;
+}
+
+.dodge-title {
+    letter-spacing: 1px;
+}
+
+.kozep {
+    display: flex;
+    justify-content: center;
+}
+
+.proba2 {
+    text-align: left;
+}
+
+table.rounded-corners {
+    border-spacing: 0;
+    border-collapse: separate;
+    border-radius: 20px;
+}
+
+@media (max-width: 992px) {
+    .dodge {
+        display: -webkit-box;
+        display: -moz-box;
+        display: -ms-flexbox;
+        display: -webkit-flex;
+        display: flex;
+        -webkit-box-orient: vertical;
+        -moz-box-orient: vertical;
+        -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+        flex-direction: column;
+        /* optional */
+        -webkit-box-align: start;
+        -moz-box-align: start;
+        -ms-flex-align: start;
+        -webkit-align-items: flex-start;
+        align-items: flex-start;
+    }
+
+    .dodge .first_div {
+        -webkit-box-ordinal-group: 2;
+        -moz-box-ordinal-group: 2;
+        -ms-flex-order: 2;
+        -webkit-order: 2;
+        order: 2;
+    }
+
+    .dodge .second_div {
+        -webkit-box-ordinal-group: 1;
+        -moz-box-ordinal-group: 1;
+        -ms-flex-order: 1;
+        -webkit-order: 1;
+        order: 1;
+    }
+}

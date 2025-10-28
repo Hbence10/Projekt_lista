@@ -1,0 +1,13 @@
+/* A varosok componentjenek a focime: */
+
+#mainTitle{
+  text-decoration: underline 2px;
+  text-underline-offset: 10px;
+}
+
+
+@media only screen and (max-width:992px) {
+  #cityContainer, #localWeather{
+      height: auto;
+  }
+}

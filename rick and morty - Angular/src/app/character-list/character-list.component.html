@@ -1,0 +1,29 @@
+<div class="container-fluid">
+
+  <div class="row">
+    <div class="col-lg-12">
+      <div class="container-xl">
+        @for (row of mainsService.rows; track $index) {
+          <div class="row">
+
+              @for (character of row; track character) {
+                <div class="col-lg-4 my-3 d-flex justify-content-center align-items-center">
+                  <app-card [@cardLoading] [character]="character"></app-card>
+                  @if(character.showSideBar){
+                    <app-side-bar [@showDetails] [character]="character"></app-side-bar>
+                  }
+                </div>
+              }
+
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+
+  <!-- <div class="row">
+  <div class="col-lg-12">
+    <app-button-row></app-button-row>
+  </div>
+</div> -->
+</div>

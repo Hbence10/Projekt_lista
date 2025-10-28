@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autók</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="icon" type="image/icon" href="img/icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!--Github ikon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!--Facebook ikon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!--Reddit ikon-->
+</head>
+
+<body>
+    <div class="container-fluid proba">
+        <div class="row">
+            <div class="col-lg-12 my-3">
+                <h1 class="text-light text-center main-title">Álom autók</h1>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 my-5">
+                <div class="card border-dark mx-auto" style="width: 20rem;" id="audi1" onmouseenter="audi_ravitel()"
+                    onmouseleave="audi_elvitel()">
+                    <img src="img/card/Audi-R8.jpg" class="card-img-top" alt="Audi-R8" title="Audi-R8">
+                    <div class="card-body">
+                        <h5 class="card-title text-dark">Audi-R8</h5>
+                        <p class="card-text">A versenysport közelsége, a teljesítmény szenvedélye és kompromisszumot nem
+                            tűrő formák. <br> Azaz az <span class="font-weight-bold">Audi R-8</span> </p>
+                        <a href="#audi2"><button class="btn btn-outline-info"><span
+                                    class="gomb">Ismertető</span></button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 my-5">
+                <div class="card border-dark mx-auto kartyak" style="width: 20rem;" id="dodge1"
+                    onmouseenter="dodge_ravitel()" onmouseleave="dodge_elvitel()">
+                    <img src="img/card/Dodge-Challanger.jpg" class="card-img-top" alt="Dodge-Challanger"
+                        title="Dodge-Challanger">
+                    <div class="card-body">
+                        <h5 class="card-title text-dark">Dodge-Challanger</h5>
+                        <p class="card-text">A motorválaszték széles skálát ölelt fel, a könnyen kezelhető
+                            hathengerestől egészen az erőteljes 426-os HEMI-ig.</p>
+                        <a href="#dodge2"><button class="btn btn-outline-info"><span
+                                    class="gomb">Ismertető</span></button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 my-5">
+                <div class="card border-dark mx-auto" style="width: 20rem;" id="nissan1" onmouseenter="nissan_ravitel()"
+                    onmouseleave="nissan_elvitel()">
+                    <img src="img/card/Nissan-R34-GT-R.jpg" class="card-img-top" alt="Nissan R34 GT-R"
+                        title="Nissan R34 GT-R">
+                    <div class="card-body">
+                        <h5 class="card-title text-dark">Nissan R34 GT-R</h5>
+                        <p class="card-text">"Ami a korszak klasszikusát illeti, a GT-R még ma is magasan áll. Hosszú
+                            idő óta az egyik legjobb autó, amit vezettünk."</p>
+                        <a href="#nissan2"><button class="btn btn-outline-info"><span
+                                    class="gomb">Ismertető</span></button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid" id="audi2">
+        <div class="row">
+            <div class="col-lg-7 p-4">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h1
+                            class="text-light text-lg-left font-italic text-sm-center text-center text-uppercase car_title mb-lg-4 mt-lg-2">
+                            Audi-R8</h1>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <p class="text-light text-lg-left text-sm-center text-center">Az Audi R8 a német Audi AG
+                            2006-tól gyártott
+                            középmotoros, állandó négykerékhajtású sportkocsija. A járművet az Audihoz tartozó quattro
+                            GmbH fejlesztette ki és gyártja, jelenleg a második generaciót. Kupé és spyder kivitelben is
+                            kapható.</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h3 class="text-center second-title text-light">Műszaki adatok</h3>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-lg-12">
+                        <h5 class="text-center text-light">V8as model</h5>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-1"></div>
+                    <div class="col-lg-10">
+                        <div class="table-responsive">
+                            <table
+                                class="table bg-light text-info rounded-top rounded-right rounded-bottom rounded-left">
+                                <thead>
+                                    <tr>
+                                        <th scope="col"
+                                            class="border-bottom border-bottom-1 border-dark border-right border-right-2 border-dark">
+                                            Max teljesitmény</th>
+                                        <th scope="col"
+                                            class="border-bottom border-bottom-1 border-dark border-right border-right-2 border-dark">
+                                            Max nyomaték</th>
+                                        <th scope="col"
+                                            class="border-bottom border-bottom-1 border-dark border-right border-right-2 border-dark">
+                                            Max sebbeség</th>
+                                        <th scope="col"
+                                            class="border-bottom border-bottom-1 border-dark border-right border-right-2 border-dark">
+                                            Váltó</th>
+                                        <th scope="col" class="border-bottom border-bottom-1 border-dark">Gyorsulás
+                                            100km/hra</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="text-break border-right border-right-2 border-dark proba2">309 kW
+                                            (420 LE)</td>
+                                        <td class="border-right border-right-2 border-dark">430 Nm</td>
+                                        <td class="border-right border-right-2 border-dark">301 km/h</td>
+                                        <td class="border-right border-right-2 border-dark">Hatfokozatú, manuális</td>
+                                        <td>4,6 s</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="col-lg-1"></div>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-lg-12">
+                        <h5 class="text-center text-light">V10es model</h5>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-1"></div>
+                    <div class="col-lg-10">
+                        <div class="table-responsive rounded">
+                            <table class="table bg-light text-info rounded">
+                                <thead>
+                                    <tr>
+                                        <th
+                                            class="border-bottom border-bottom-1 border-dark border-right border-right-2 border-dark">
+                                            Max teljesitmény</th>
+                                        <th scope="col"
+                                            class="border-bottom border-bottom-1 border-dark border-right border-right-2 border-dark">
+                                            Max nyomaték</th>
+                                        <th scope="col"
+                                            class="border-bottom border-bottom-1 border-dark border-right border-right-2 border-dark">
+                                            Max sebbeség</th>
+                                        <th scope="col"
+                                            class="border-bottom border-bottom-1 border-dark border-right border-right-2 border-dark">
+                                            Váltó</th>
+                                        <th scope="col" class="border-bottom border-bottom-1 border-dark">Gyorsulás
+                                            100km/hra</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="text-break border-right border-right-2 border-dark">386 kW (526 LE)
+                                        </td>
+                                        <td class="border-right border-right-2 border-dark">530 Nm</td>
+                                        <td class="border-right border-right-2 border-dark">317 km/h</td>
+                                        <td class="border-right border-right-2 border-dark">Hatfokozatú manuális/
+                                            hétfokozatú automata</td>
+                                        <td>3,9 s</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="col-lg-1"></div>
+                </div>
+                <div class="row mt-4">
+                    <div class="col-lg-12 text-center">
+                        <a href="https://wwww.audi.hu/r8" target="_blank"><button
+                                class="btn btn-outline-light text-center"><span class="gomb">További
+                                    adatok</span></button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5 audi-kép" title="Audi-R8">
+                <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid piros dodge" id="dodge2">
+        <div class="row">
+            <div class="col-lg-5 dodge-kép first_div" title="Dodge-Challanger">
+                <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+            </div>
+            <div class="col-lg-7 second_div">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h1
+                            class="text-warning text-lg-left text-sm-center text-center text-uppercase ml-lg-3 mb-lg-4 mt-lg-4 car_title font-italic mt-md-3 mt-sm-3 mt-3">
+                            Dodge Challanger</h1>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <p class="text-lg-left text-warning ml-lg-3 mb-lg-4">A Dodge Challenger az amerikai Dodge
+                            autógyártó által gyártott három különböző generációs autó (ebből kettő pony car) neve. A
+                            Challenger nevet azonban a Dodge először 1959-ben használta a teljes méretű Coronet Silver
+                            Challenger "értékálló változatának" forgalmazására.</p>
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-lg-12 translate-middle kozep">
+                        <select id="select" for="select"
+                            class="form-select piros text-warning border border-dark bg-dark rounded p-1"
+                            aria-label="Default select example">
+                            <option selected value="alap" id="alap"
+                                class="text-center text-lg-center text-md-center text-sm-center">Válasszon generációt
+                            </option>
+                            <option value="elso" id="elso" class="text-center">Első</option>
+                            <option value="masodik" id="masodik" class="text-center">Második</option>
+                            <option value="harmadik" id="harmadik" class="text-center">Harmadik</option>
+                        </select>
+                    </div>
+                    <br>
+                </div>
+                <div class="row" id="elso_gen" style="display: none;">
+                    <div class="col-lg-12">
+                        <h4 class="alcim text-warning text-center">1. Generation (1970–1974)</h4>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <p class="text-warning text-lg-left ml-lg-3 mb-lg-4">
+                                    A "challenger" név első használata 1959-ben a Dodge Silver
+                                    Challenger nevű, csak kétajtós kupé kivitelű felszereltségi csomagra vonatkozott. Az
+                                    1969 őszén, az 1970-es modellévre bemutatott Challenger a Chrysler két
+                                    E-karosszériás autójának egyike volt, a másik a valamivel kisebb Plymouth Barracuda.
+                                    <br>
+                                    Az egyik legelső Dodge Challanger autó:
+                                </p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <h4 class="alcim text-warning text-center">1970 Dodge Challenger R/T Gallery</h4>
+                            </div>
+                        </div>
+                        <div class="row p-3">
+                            <div class="col-lg-5 col-md-7 col-sm-7 col-7">
+                                <img src="img/dodge/dodge_1.jpg" alt="1970 Challenger R/T" title="1970 Challenger R/T"
+                                    class="img-fluid dodge_kepek">
+                            </div>
+                            <div class="col-lg-7 col-md-5 col-sm-5 col-5">
+                                <ul class="text-warning ml-0">
+                                    <li><span class="font-weight-bold ml-0">Max sebesség:</span> 235 km/h </li>
+                                    <li><span class="font-weight-bold ml-0">Max Nyomaték:</span> 555.89 Nm</li>
+                                    <li><span class="font-weight-bold ml-0">Teljesitmény:</span> 316.9 kw</li>
+                                    <li><span class="font-weight-bold ml-0">Motor:</span> Hemi V8</li>
+                                    <li><span class="font-weight-bold ml-0">Váltó:</span> Pistol Grip 4-Speed Manual
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" id="masod_gen" style="display: none;">
+                    <div class="col-lg-12">
+                        <h4 class="alcim text-warning text-center">2. Generation (1978-1983)</h4>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <p class="text-warning text-lg-left ml-lg-3 mb-lg-4">
+                                    Az 1978-as modellévtől kezdődően a Dodge a korai Mitsubishi Galant Lambda kupé
+                                    átkeresztelt változatát Dodge Challenger néven forgalmazta - a Dodge kereskedőkön
+                                    keresztül, mint saját import, eredetileg "Dodge Colt Challenger" néven. A 2.
+                                    Generáció egyik tagja:
+                                </p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <h4 class="alcim text-warning text-center">1981 Challenger X</h4>
+                            </div>
+                        </div>
+                        <div class="row p-3">
+                            <div class="col-lg-5 col-md-7 col-sm-7 col-7">
+                                <img src="img/dodge/dodge_2.jpg" alt="1981 Challenger X" title="1981 Challenger X"
+                                    class="img-fluid dodge_kepek">
+                            </div>
+                            <div class="col-lg-7 col-md-5 col-sm-5 col-5">
+                                <ul class="text-warning">
+                                    <li><span class="font-weight-bold">Max sebesség:</span></li>
+                                    <li><span class="font-weight-bold">Max Nyomaték:</span></li>
+                                    <li><span class="font-weight-bold">Teljesitmény:</span></li>
+                                    <li><span class="font-weight-bold">Motor:</span></li>
+                                    <li><span class="font-weight-bold">Váltó:</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" id="harmad_gen" style="display: none;">
+                    <div class="col-lg-12">
+                        <h4 class="alcim text-warning text-center">3. Generation (2008-napjainkig)</h4>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <p class="text-warning text-lg-left ml-lg-3 mb-lg-4">
+                                    A Dodge Challenger Concept a 2006-os Észak-Amerikai Nemzetközi Autókiállításon
+                                    mutatkozott be, és a 2008-ban gyártásba kerülő 3. generációs Dodge Challenger
+                                    előzetese volt. A Dodge Challenger Concept számos dizájnelemét az 1970-es Dodge
+                                    Challenger R/T-ről vették át.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <h4 class="alcim text-warning text-center">2021 Dodge Challenger SXT RWD</h4>
+                            </div>
+                        </div>
+                        <div class="row p-3">
+                            <div class="col-lg-5 col-md-7 col-sm-7 col-7">
+                                <img src="img/dodge/dodge_3.jpg" alt="2021 Dodge Challenger SXT RWD"
+                                    title="2021 Dodge Challenger SXT RWD" class="img-fluid dodge_kepek">
+                            </div>
+                            <div class="col-lg-7 col-md-5 col-sm-5 col-5">
+                                <ul class="text-warning">
+                                    <li><span class="font-weight-bold">Max sebesség:</span></li>
+                                    <li><span class="font-weight-bold">Max Nyomaték:</span></li>
+                                    <li><span class="font-weight-bold">Teljesitmény:</span></li>
+                                    <li><span class="font-weight-bold">Motor:</span> Regular Unleaded V-6</li>
+                                    <li><span class="font-weight-bold">Váltó:</span> Automatic w/OD, 8 fokozat</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid kek" id="nissan2">
+        <div class="row">
+            <div class="col-lg-7">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h1
+                            class="car_title szoveg text-lg-left text-sm-center text-center text-uppercase ml-lg-3 mb-lg-2 mt-lg-4 font-italic mt-md-3 mt-sm-3 mt-3">
+                            Nissan R34 GT-R</h1>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h4 class="alcim szoveg text-lg-center text-sm-center text-center my-md-3">Eredete</h4>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <p class="szoveg text-lg-left text-md-left text-sm-left text-left ml-lg-3 mb-lg-4">A
+                            legendás Skyline-t, amelyet
+                            először 1957-ben mutattak be, eredetileg a japán Prince Motor
+                            Company gyártotta. A Prince Skyline gyártása 1957-től 1966-ig tartott, amikor a Prince és a
+                            Nissan egyesült. A szerény eredetű, meglehetősen szerény, 4 ajtós luxusautónak indult
+                            Skyline az egyesülést követően kezdett teljesítményre épülő sportautóvá fejlődni. Ma a
+                            Skyline-t leginkább a modern GT-R befolyásos elődjeként ismerik.</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="embed-responsive embed-responsive-16by9" title="Nissan R34 GT-R videó"
+                            style="width: 95%; margin: auto;">
+                            <iframe style="margin-top: 10px; margin-bottom: 10px;" class="embed-responsive-item"
+                                src="video.mp4" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-4 mb-4">
+                    <div class="col-lg-12 text-center">
+                        <a href="https://www.nissanusa.com/experience-nissan/news-and-events/evolution-from-skyline-to-gt-r.html"
+                            target="_blank"><button class="btn btn-outline-light text-center"><span
+                                    class="gomb">Pontosabb
+                                    adatok</span></button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5 nissan-kép" title="Nissan-R34-GT-R">
+                <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-white">
+        <div class="row">
+            <div class="col-lg-12">
+                <p class="text-center m-0">© Minden jog fentartva</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12">
+                <p class="text-center m-0">Elérhetőség:
+                    <a href="https://github.com/Hbence10" target="_blank" rel="noopener noreferrer"> <i
+                            class="fa fa-github"></i></a>
+                    <a href="https://www.facebook.com/halmai.bence.5" target="_blank" rel="noopener noreferrer"><i
+                            class="fa fa-facebook-f"></i></a>
+                    <a href="" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="img/discord-icon.svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-discord" style="color: white;">
+                            <path
+                                d="M13.545 2.907a13.227 13.227 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.19 12.19 0 0 0-3.658 0 8.258 8.258 0 0 0-.412-.833.051.051 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.041.041 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032c.001.014.01.028.021.037a13.276 13.276 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019c.308-.42.582-.863.818-1.329a.05.05 0 0 0-.01-.059.051.051 0 0 0-.018-.011 8.875 8.875 0 0 1-1.248-.595.05.05 0 0 1-.02-.066.051.051 0 0 1 .015-.019c.084-.063.168-.129.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.052.052 0 0 1 .053.007c.08.066.164.132.248.195a.051.051 0 0 1-.004.085 8.254 8.254 0 0 1-1.249.594.05.05 0 0 0-.03.03.052.052 0 0 0 .003.041c.24.465.515.909.817 1.329a.05.05 0 0 0 .056.019 13.235 13.235 0 0 0 4.001-2.02.049.049 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.034.034 0 0 0-.02-.019Zm-8.198 7.307c-.789 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612Zm5.316 0c-.788 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612Z" />
+                        </svg>
+                    </a>
+                    <a href="mailto:sulisdolgok8@gmail.com" target="_blank" rel="noopener noreferrer"><i
+                            class="fa fa-envelope"></i></a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

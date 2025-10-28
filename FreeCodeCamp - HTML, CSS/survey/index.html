@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="header">
+        <h1 id="title">freeCodeCamp Survey Form</h1>
+        <p id="description">Thank you for taking the time to help us improve the platform</p>
+    </div>
+   
+        <form action="" id="survey-form">
+            <label id="name-label">Name</label><br>
+            <input type="text" id="name" required placeholder="Enter your name"><br>
+
+            <label id="email-label">Email</label><br>
+            <input id="email" type="email" required placeholder="Enter your email"><br>
+
+            <label id="number-label">Age (optional)</label><br>
+            <input id="number" type="number" placeholder="Age" min="12" max="70">
+
+            <h3>Which option best describes your current role?</h3>
+            <select name="role" id="dropdown">
+                <option value=none" selected disabled hidden>Select current role</option>
+                <option value="Student">Student</option>
+                <option value="Full Time Job">Full Time Job</option>
+                <option value="Full Time Learner">Full Time Learner</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <h3>Would you recommend freeCodeCamp to a friend?</h3>
+
+            <input type="radio" name="choice" id="definietly" value="definietly">
+            <label for="choice">Definietly</label><br>
+
+            <input type="radio" name="choice" id="maybe" value="maybe">
+            <label for="choice">Maybe</label><br>
+
+            <input type="radio" name="choice" id="notsure" value="notsure">
+            <label for="choice">Not sure</label>
+
+
+            <h3>What is your favorite feature of freeCodeCamp?</h3>
+            <select name="feature" id="feature">
+                <option value=none" selected disabled hidden>Select an option</option>
+                <option value="Challanges">Challanges</option>
+                <option value="Projects">Projects</option>
+                <option value="Community">Community</option>
+                <option value="Open source">Open source</option>
+            </select>
+
+            <h3>What would you like to see improved? (Check all that apply)</h3>
+
+            <input type="checkbox" name="suggestion" id="frontend" value="frontend">
+            <label for="suggestion">Front-end Projects</label><br>
+            <input type="checkbox" name="suggestion" id="backend" value="frontend">
+            <label for="suggestion">Back-end Projects</label><br>
+            <input type="checkbox" name="suggestion" id="Datav" value="datav">
+            <label for="suggestion">Data Visualization</label><br>
+            <input type="checkbox" name="suggestion" id="challeng" value="challang">
+            <label for="suggestion">Challanges</label><br>
+            <input type="checkbox" name="suggestion" id="opens" value="opens">
+            <label for="suggestion">Open Source Community</label><br>
+            <input type="checkbox" name="suggestion" id="gitterhelp" value="gitterhelp">
+            <label for="suggestion">Gitter help rooms</label><br>
+            <input type="checkbox" name="suggestion" id="videos" value="video">
+            <label for="suggestion">Videos</label><br>
+            <input type="checkbox" name="suggestion" id="citymeet" value="citymeet">
+            <label for="suggestion">City Meetups</label><br>
+            <input type="checkbox" name="suggestion" id="wiki" value="wiki">
+            <label for="suggestion">Wiki</label><br>
+            <input type="checkbox" name="suggestion" id="forum" value="forum">
+            <label for="suggestion">Forum</label><br>
+            <input type="checkbox" name="suggestion" id="addcourse" value="addcourse">
+            <label for="suggestion">Additional Courses</label><br>
+
+            <h3>Any comments or suggestions?</h3>
+            <textarea name="area" id="area" cols="30" rows="10"></textarea><br>
+
+            <button type="submit" id="submit">Submit</button>
+        </form>
+
+    
+</body>
+
+</html>

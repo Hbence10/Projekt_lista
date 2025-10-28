@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Handjet:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Boogaloo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Boogaloo&family=Pattaya&display=swap');
+
+
+.cardImg{
+    transition: 0.5s;
+    width: 195px !important;
+    height: 240px !important;
+    margin: 15px 0px;
+    border-radius: 5px;
+}
+
+.cardImg:hover{
+    transition: 0.5s;
+    transform: scale(1.75, 1.75);
+}
+
+body    {
+    background-image: url("images/other/bg.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    color: white !important;
+}
+
+#timerPlace{
+    position: absolute;
+    left: 25px;
+    position: fixed;
+    top: 25px;
+}
+
+#resultDiv{
+    height: 60%;
+    width: 70%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+}
+
+#resultImg{
+    height: 75%;
+    width: 50% !important;
+}
+
+.timeText{
+    font-family: "Handjet", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-size: 60px;
+}
+
+.mainTitle{
+    font-family: "Boogaloo", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#creatorTitle{
+    font-family: "Pattaya", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@media only screen and (max-width: 992px) {
+    #timerPlace{
+        top: 20px;
+        z-index: 9999;
+        background-color: rgba(0, 0, 0, 0.9);
+    }
+
+    #resultDiv{
+        position: fixed;
+    }
+
+    #resultImg{
+        width: 90% !important;
+    }
+  }

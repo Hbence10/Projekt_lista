@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Protest+Riot&display=swap');
+
+*{
+    font-family: 'Protest Riot', sans-serif;
+    color: white;
+}
+
+body{
+    background-image: url("img/bg.png");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+}
+
+.unselected{
+   display: none;
+}
